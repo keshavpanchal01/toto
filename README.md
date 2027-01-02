@@ -1,19 +1,18 @@
-# Toto | Digital Health Self-Care Prototype
+# Toto | Self-Care Information Prototype
 
-A browser-based adult self-care information prototype for India. It explores how structured symptom screening can guide users towards appropriate next steps.
+## What it does
+An educational prototype that helps adults in India explore self-care information for common symptoms.
 
-## Technical approach
+## How it works
+- Asks about symptoms, duration and relevant health information.
+- Checks for warning signs and reasons to seek medical attention or avoid certain medicines.
+- Connects the information to published evidence and an ingredient catalogue.
 
-- Multi-symptom questionnaire with duration and contextual safety checks.
-- Rule-based escalation for warning signs and contraindications.
-- Evidence-linked medicine information and a structured ingredient/product catalogue.
-- Responsive interface with theme switching.
+**Contribution:** Designed an interactive information workflow. The repository contains the compiled website, not the original editable source or tests.
 
-**Stack:** React, TanStack Router, JavaScript, CSS, static web deployment.
+**Why it matters:** Demonstrates how a structured questionnaire can present safety information clearly. It is not a validated clinical decision tool.
 
-## Project contribution and outcome
-
-Built an interactive information workflow connecting symptom selection, safety questions, escalation rules and references. The repository contains the deployed front-end bundle, not the original editable source or a test suite. No clinical validation, diagnostic accuracy or patient outcomes are claimed.
+**Technology:** React, TanStack Router, JavaScript, CSS.
 
 ## Repository
 
